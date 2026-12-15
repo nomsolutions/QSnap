@@ -1,6 +1,6 @@
 # QSnap
 
-**Quick Snap Windows** – Chụp vùng màn hình vào clipboard chỉ với một phím tắt.
+**Quick Snap Windows** – Chụp vùng màn hình vào clipboard chỉ với một phím tắt, vẽ và đánh dấu lên ảnh ngay sau khi chụp.
 
 [![Release](https://img.shields.io/github/v/release/nomsolutions/QSnap?label=Phiên%20bản)](https://github.com/nomsolutions/QSnap/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/nomsolutions/QSnap/total?label=Lượt%20tải)](https://github.com/nomsolutions/QSnap/releases)
@@ -14,7 +14,8 @@
 - **Chụp nhanh bằng phím tắt** – mặc định `Ctrl + Shift + X`, đổi được trong Cài đặt.
 - **Kéo chọn vùng** trên toàn bộ màn hình, hiện kích thước vùng chọn theo pixel.
 - **Ảnh vào thẳng clipboard** – chụp xong nhấn `Ctrl + V` để dán vào Zalo, Word, email, trình chỉnh ảnh…
-- **Xem trước ảnh vừa chụp** trong thông báo góc màn hình (bật/tắt trong Cài đặt).
+- **Vẽ lên ảnh ngay sau khi chụp** – 5 màu, 5 cỡ nét, nét vẽ mượt, hoàn tác và làm lại; bấm *Copy ảnh* là xong.
+- **Hoặc chỉ xem trước** ảnh vừa chụp trong thông báo góc màn hình (chọn trong Cài đặt).
 - **Nhiều màn hình, DPI cao** – chụp đúng pixel thật trên mọi màn hình (Per-Monitor DPI).
 - **Gọn nhẹ** – một tệp `.exe` duy nhất, không cần cài .NET, chạy dưới khay hệ thống.
 - **Giao diện sáng/tối** tự động theo Windows.
@@ -40,10 +41,24 @@
 | Chụp vùng màn hình | Nhấn `Ctrl + Shift + X`, hoặc bấm biểu tượng QSnap ở khay hệ thống |
 | Chọn vùng | Kéo chuột trái |
 | Huỷ | `Esc` hoặc chuột phải |
+| Vẽ lên ảnh | Chọn màu, cỡ nét rồi kéo chuột trái trên ảnh |
+| Hoàn tác / làm lại | `Ctrl + Z` / `Ctrl + Y`, hoặc hai nút mũi tên trên thanh công cụ |
+| Copy ảnh đã vẽ | Bấm **Copy ảnh**, cửa sổ chỉnh sửa tự đóng |
 | Dán ảnh | `Ctrl + V` vào ứng dụng bất kỳ |
 | Cài đặt, Giới thiệu | Chuột phải biểu tượng ở khay hệ thống |
 
 > Phím tắt là phím toàn cục, áp dụng cho mọi ứng dụng. Nếu trùng với phím quen dùng (ví dụ `Ctrl + Shift + X` mở Extensions trong VS Code), hãy đổi trong **Cài đặt → Phím tắt chụp vùng màn hình**.
+
+### Sau khi chụp
+
+Chọn một trong hai cách hiển thị trong **Cài đặt → Chụp màn hình**:
+
+- **Hiển thị ảnh chỉnh sửa** (mặc định): ảnh mở trong cửa sổ để vẽ, khoanh, đánh dấu.
+- **Hiển thị ảnh vừa chụp trong thông báo**: chỉ xem trước ở góc màn hình.
+
+Tắt cả hai thì QSnap chỉ báo đã sao chép ảnh. Dù chọn cách nào, ảnh gốc cũng vào clipboard ngay khi chụp, nên không cần vẽ thì dán luôn.
+
+> Đóng cửa sổ chỉnh sửa hoặc chụp ảnh mới khi chưa bấm **Copy ảnh** thì các nét đã vẽ sẽ mất.
 
 ## Cập nhật
 
