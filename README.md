@@ -8,9 +8,8 @@
 ![Free](https://img.shields.io/badge/Giá-Miễn%20phí-2ea44f)
 ### [⬇️ Tải QSnap.exe (bản mới nhất)](https://github.com/nomsolutions/QSnap/releases/latest/download/QSnap.exe)
 <p align="center">
-<img width="462" height="572" alt="image" src="https://github.com/user-attachments/assets/60dc6594-98b4-4cd6-be83-877137fca307" />
+<img width="966" height="1008" alt="image" src="https://github.com/user-attachments/assets/e1cc03fb-6a1a-427e-80f3-7a67dfd964cb" />
 </p>
-
 
 ## Tính năng
 
@@ -23,6 +22,9 @@
 - **Gọn nhẹ** – một tệp `.exe` duy nhất, không cần cài .NET, chạy dưới khay hệ thống.
 - **Giao diện sáng/tối** tự động theo Windows.
 - **Tự cập nhật** – kiểm tra phiên bản mới mỗi ngày, bấm *Cập nhật ngay* là tự tải, kiểm tra mã SHA-256 và cài.
+<p align="center">
+<img width="462" height="572" alt="image" src="https://github.com/user-attachments/assets/60dc6594-98b4-4cd6-be83-877137fca307" />
+</p>
 
 ## Cài đặt
 
