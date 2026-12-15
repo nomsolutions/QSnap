@@ -7,7 +7,10 @@
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows)
 ![Free](https://img.shields.io/badge/Giá-Miễn%20phí-2ea44f)
 ### [⬇️ Tải QSnap.exe (bản mới nhất)](https://github.com/nomsolutions/QSnap/releases/latest/download/QSnap.exe)
-<img width="457" height="569" alt="Ảnh cài đặt" src="https://github.com/user-attachments/assets/edd7975d-6303-4ed2-a1dc-29418a5b5748" />
+<p align="center">
+<img width="462" height="572" alt="image" src="https://github.com/user-attachments/assets/60dc6594-98b4-4cd6-be83-877137fca307" />
+</p>
+
 
 ## Tính năng
 
